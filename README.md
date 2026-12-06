@@ -15,11 +15,11 @@ The application has four classes:
 
 ### Class diagram
 
-![Class diagram](C:\Users\driss\Desktop\ClassDiagramDarijaTranslator.png)
+![Class diagram](ClassDiagramDarijaTranslator.png)
 
 ### Deployment diagram
 
-![Deployment diagram](C:\Users\driss\Desktop\deployment-diagram.png)
+![Deployment diagram](deployment-diagram.png)
 
 Clients (web browser, mobile app or Postman) send HTTPS requests with Basic Auth to the server. The server runs the Spring Boot application and calls the external Gemini API to get the translation.
 
